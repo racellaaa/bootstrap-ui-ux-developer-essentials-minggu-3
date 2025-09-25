@@ -1,0 +1,246 @@
+<!-- 
+Nama Lengkap : Keyla Raissa Sasikirana
+Absen        : 9
+Kelas        : XI TKJ 4
+-->
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!--Bootstrap-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+  <title>UI/UX Developer Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      font-family: "Funnel Sans", sans-serif;
+    }
+
+    .mytitle {
+      width: 100%;
+      height: 300px;
+      background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+        url('img/16685613_5779873.jpg');
+      background-position: center;
+      background-size: cover;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mytitle>button {
+      width: 200px;
+      height: 30px;
+      background-color: transparent;
+      color: aliceblue;
+      border-radius: 99px;
+      border: 1px solid white;
+    }
+
+    .mycard {
+      margin: 30px auto 0px auto;
+      width: 95%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .fakecomment {
+      color: rgb(159, 10, 240);
+    }
+
+    .mypost {
+      width: 95%;
+      max-width: 500px;
+      margin: 20px auto 0px auto;
+      padding: 10px;
+      box-shadow: 0px 0px 6px 0px rgb(217, 212, 212);
+      margin-bottom: 20px;
+    }
+
+    .mybtnss {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .mybtnss>button {
+      margin-right: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="mytitle">
+    <h1>UI/UX Developer Essentials</h1>
+    <button>Add a new tool</button>
+  </div>
+
+  <!-- Form Input -->
+  <div class="mypost">
+    <div class="form-floating mb-3">
+      <input type="url" class="form-control" id="floatingInput" placeholder="https://figma.com">
+      <label for="floatingInput">Tool Website URL</label>
+    </div>
+    <div class="input-group mb-3">
+      <label class="input-group-text" for="inputGroupSelect01">STARS</label>
+      <select class="form-select" id="inputGroupSelect01">
+        <option selected>SELECT A RATING</option>
+        <option value="1">⭐️</option>
+        <option value="2">⭐️⭐️</option>
+        <option value="3">⭐️⭐️⭐️</option>
+        <option value="4">⭐️⭐️⭐️⭐️</option>
+        <option value="5">⭐️⭐️⭐️⭐️⭐️</option>
+      </select>
+    </div>
+    <div class="form-floating">
+      <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea"></textarea>
+      <label for="floatingTextarea">Comments</label>
+    </div>
+
+    <div class="mybtnss">
+      <button type="button" class="btn btn-primary">Save</button>
+      <button type="button" class="btn btn-outline-primary">Close</button>
+    </div>
+  </div>
+
+  <!-- Cards -->
+  <div class="mycard">
+    <div class="row row-cols-1 row-cols-md-4 g-2">
+
+      <!-- Figma -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/figma.png" class="card-img-top" alt="Figma">
+          <div class="card-body">
+            <h5 class="card-title">Figma</h5>
+            <p class="card-text">Collaborative UI design tool loved by designers.</p>
+            <p>⭐️⭐️⭐️⭐️⭐️</p>
+            <p class="fakecomment">Best for teamwork</p>
+            <a href="https://figma.com" target="_blank" class="btn btn-primary">Visit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Adobe XD -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/adobe-xd.png" class="card-img-top" alt="Adobe XD">
+          <div class="card-body">
+            <h5 class="card-title">Adobe XD</h5>
+            <p class="card-text">Design and prototype user experiences quickly.</p>
+            <p>⭐️⭐️⭐️⭐️</p>
+            <p class="fakecomment">Smooth prototyping</p>
+            <a href="https://adobe.com/products/xd.html" target="_blank" class="btn btn-primary">Visit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Canva -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/canva-icon.png" class="card-img-top" alt="Canva Logo">
+          <div class="card-body">
+            <h5 class="card-title">Canva</h5>
+            <p class="card-text">Easy-to-use design platform for quick visuals.</p>
+            <p>⭐️⭐️⭐️⭐️⭐️</p>
+            <p class="fakecomment">Perfect for mockups</p>
+            <a href="https://canva.com" target="_blank" class="btn btn-primary">Visit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Miro -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/miro-icon.png" class="card-img-top" alt="Miro Logo">
+          <div class="card-body">
+            <h5 class="card-title">Miro</h5>
+            <p class="card-text">Collaborative whiteboard platform for UX brainstorming.</p>
+            <p>⭐️⭐️⭐️⭐️</p>
+            <p class="fakecomment">Great for ideation</p>
+            <a href="https://miro.com" target="_blank" class="btn btn-primary">Visit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotjar -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/hotjar.png" class="card-img-top" alt="Hotjar Logo">
+          <div class="card-body">
+            <h5 class="card-title">Hotjar</h5>
+            <p class="card-text">UX analytics tool with heatmaps and recordings.</p>
+            <p>⭐️⭐️⭐️⭐️</p>
+            <p class="fakecomment">Helps understand users</p>
+            <a href="https://hotjar.com" target="_blank" class="btn btn-primary">Visit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Maze -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/maze.png" class="card-img-top" alt="Maze Logo">
+          <div class="card-body">
+            <h5 class="card-title">Maze</h5>
+            <p class="card-text">Remote usability testing for UX research.</p>
+            <p>⭐️⭐️⭐️⭐️⭐️</p>
+            <p class="fakecomment">Great for testing</p>
+            <a href="https://maze.co" target="_blank" class="btn btn-primary">Visit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Optimal Workshop -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/optimal-workshop.png" class="card-img-top" alt="Optimal Workshop Logo">
+          <div class="card-body">
+            <h5 class="card-title">Optimal Workshop</h5>
+            <p class="card-text">UX research suite for card sorting & tree tests.</p>
+            <p>⭐️⭐️⭐️⭐️</p>
+            <p class="fakecomment">Great for structure testing</p>
+            <a href="https://optimalworkshop.com" target="_blank" class="btn btn-primary">Visit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lookback -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/lookback.png" class="card-img-top" alt="Lookback Logo">
+          <div class="card-body">
+            <h5 class="card-title">Lookback</h5>
+            <p class="card-text">User testing tool with live interviews and recordings.</p>
+            <p>⭐️⭐️⭐️⭐️</p>
+            <p class="fakecomment">Perfect for UX research</p>
+            <a href="https://lookback.io" target="_blank" class="btn btn-primary">Visit</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+
+</html>
